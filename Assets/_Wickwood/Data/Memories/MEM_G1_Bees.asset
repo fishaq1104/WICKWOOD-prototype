@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e2c91e5eb7e1ab4eb85033426b82f87, type: 3}
+  m_Name: MEM_G1_Bees
+  m_EditorClassIdentifier: Assembly-CSharp::Wickwood.WWMemoryDef
+  memory:
+    id: MEM_G1_Bees
+    title: The Beehive Neighbours
+    chapter: "Glow One \u2022 Threadwell Green"
+    location: The Beehive
+    description: By the beehive I met a gardener who grows the prettiest flowers
+      and the Bee Supporter, who looks after the bees. They don't always agree about
+      where the hive should go.
+    playerChoice: 
+    outcome: Maybe we can help them find a spot that's good for bees and flowers!
+    characters:
+    - characterId: gardener
+      role: Grows the flowers by the hive.
+    - characterId: beefriend
+      role: Looks after the bees.
+    snapshot: Snap_Bees
+    category: 2
+    order: 0
+    recordedAt: 
+  triggerFlag: Met_bee
+  useLastDialogueChoice: 0
+  isSample: 0

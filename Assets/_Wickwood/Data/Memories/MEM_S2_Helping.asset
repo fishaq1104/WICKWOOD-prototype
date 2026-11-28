@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e2c91e5eb7e1ab4eb85033426b82f87, type: 3}
+  m_Name: MEM_S2_Helping
+  m_EditorClassIdentifier: Assembly-CSharp::Wickwood.WWMemoryDef
+  memory:
+    id: MEM_S2_Helping
+    title: A Helping Hand
+    chapter: "Side Story \u2022 The Kite Meadow"
+    location: The Beehive Garden
+    description: The Concerned Gardener was carrying heavy flowerpots past the beehive
+      and looked very tired.
+    playerChoice: I'll carry the pots with you!
+    outcome: We moved every pot together. She gave me a strip of bright felt "for
+      something important".
+    characters:
+    - characterId: gardener
+      role: Needed help with the flowerpots.
+    - characterId: wick
+      role: Lit the way between the flower beds.
+    snapshot: Snap_KiteHelp
+    category: 0
+    order: 0
+    recordedAt: 
+  triggerFlag: 
+  useLastDialogueChoice: 0
+  isSample: 1

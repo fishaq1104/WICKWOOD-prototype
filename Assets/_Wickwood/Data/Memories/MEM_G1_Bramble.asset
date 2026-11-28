@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e2c91e5eb7e1ab4eb85033426b82f87, type: 3}
+  m_Name: MEM_G1_Bramble
+  m_EditorClassIdentifier: Assembly-CSharp::Wickwood.WWMemoryDef
+  memory:
+    id: MEM_G1_Bramble
+    title: Meeting Bramble
+    chapter: "Glow One \u2022 Threadwell Green"
+    location: Threadwell Green
+    description: Bramble is the gardener of Threadwell Green. He looks after the
+      shed, the seeds and all the flower beds.
+    playerChoice: 
+    outcome: Now I know who to ask about the garden!
+    characters:
+    - characterId: bramble
+      role: The gardener.
+    snapshot: Snap_Bramble
+    category: 2
+    order: 0
+    recordedAt: 
+  triggerFlag: Met_bramble
+  useLastDialogueChoice: 0
+  isSample: 0

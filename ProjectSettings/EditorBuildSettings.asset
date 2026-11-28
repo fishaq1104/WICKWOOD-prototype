@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Wickwood/Scenes/MainMenu.unity
+    guid: b568c2bbbbf3114479a93a225c217572
+  - enabled: 1
+    path: Assets/_Wickwood/Scenes/Village_Main.unity
+    guid: 84f80b0b4edbf554f8b1689f1dba39c6
+  - enabled: 1
+    path: Assets/_Wickwood/Scenes/Garden_Area.unity
+    guid: 7fe9daadd75b1f1459e035a3c596cbfa
+  - enabled: 1
+    path: Assets/_Wickwood/Scenes/Greenhouse_Area.unity
+    guid: db3979e6f2b8afa4499b2dbbffc5e20d
+  - enabled: 1
+    path: Assets/_Wickwood/Scenes/Forest_Area.unity
+    guid: 13e60105392a9da43a566d28ebc5507f
+  - enabled: 1
+    path: Assets/_Wickwood/Scenes/Cottage_Interior.unity
+    guid: 1de1a1ddaff199448af0aa927695c81f
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

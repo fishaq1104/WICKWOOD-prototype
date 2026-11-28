@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e2c91e5eb7e1ab4eb85033426b82f87, type: 3}
+  m_Name: MEM_S1_NewFriend
+  m_EditorClassIdentifier: Assembly-CSharp::Wickwood.WWMemoryDef
+  memory:
+    id: MEM_S1_NewFriend
+    title: A New Friend
+    chapter: "Side Story \u2022 The Kite Meadow"
+    location: Pip's Treehouse
+    description: 'Near the treehouse I met Pip, a moss sprite who notices tiny things:
+      a ladybird on a leaf, a snapped thread, a footprint in the dew.'
+    playerChoice: I said hello and asked what Pip was looking at.
+    outcome: Pip showed me a trail of torn kite string blowing across the meadow.
+    characters:
+    - characterId: pip
+      role: Showed me the torn string.
+    - characterId: wick
+      role: Said hello in a very bright voice.
+    snapshot: Snap_KiteFriend
+    category: 2
+    order: 0
+    recordedAt: 
+  triggerFlag: 
+  useLastDialogueChoice: 0
+  isSample: 1

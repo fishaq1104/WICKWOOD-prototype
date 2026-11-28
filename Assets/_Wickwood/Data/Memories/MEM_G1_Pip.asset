@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e2c91e5eb7e1ab4eb85033426b82f87, type: 3}
+  m_Name: MEM_G1_Pip
+  m_EditorClassIdentifier: Assembly-CSharp::Wickwood.WWMemoryDef
+  memory:
+    id: MEM_G1_Pip
+    title: Meeting Pip
+    chapter: "Glow One \u2022 Threadwell Green"
+    location: Threadwell Green
+    description: 'Pip is a little moss sprite who notices all the tiny things: ladybirds,
+      footprints, even a snapped thread!'
+    playerChoice: 
+    outcome: If anything is ever lost, Pip is the friend to ask.
+    characters:
+    - characterId: pip
+      role: A moss sprite.
+    snapshot: Snap_Pip
+    category: 2
+    order: 0
+    recordedAt: 
+  triggerFlag: Met_pip
+  useLastDialogueChoice: 0
+  isSample: 0

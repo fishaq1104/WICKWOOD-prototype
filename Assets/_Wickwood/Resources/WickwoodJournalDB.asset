@@ -1,0 +1,356 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 169be4a42cb5f9e43a48a96f971ecf72, type: 3}
+  m_Name: WickwoodJournalDB
+  m_EditorClassIdentifier: Assembly-CSharp::Wickwood.WWJournalDatabase
+  memories:
+  - {fileID: 11400000, guid: 169f424173b54a744a51176e3b4b282b, type: 2}
+  - {fileID: 11400000, guid: 38c5c61a205a2744faf215192a0e4fd6, type: 2}
+  - {fileID: 11400000, guid: 463cbc3de0f5c3a418c6d5a34f2d3405, type: 2}
+  - {fileID: 11400000, guid: 6a7f8ce00141c104ca9d8570d8d2191b, type: 2}
+  - {fileID: 11400000, guid: 7114a31166fac914586adc99bbae82a8, type: 2}
+  - {fileID: 11400000, guid: dd596cdc51e51ec46b508245464b2bc8, type: 2}
+  - {fileID: 11400000, guid: aa378307f5f02e1499279f2a9a312e64, type: 2}
+  - {fileID: 11400000, guid: 2c52e97872b4f084bbe8a50edeb2bdea, type: 2}
+  - {fileID: 11400000, guid: 624d23470fe5dc34a9cf27f81acb1c21, type: 2}
+  - {fileID: 11400000, guid: 2ad8714ee1374a848a9af9730cd5bb44, type: 2}
+  - {fileID: 11400000, guid: a970be983d7321643b7e0a76fe8abd29, type: 2}
+  - {fileID: 11400000, guid: 6ecfc3b3a8d65154a9262115b74a5054, type: 2}
+  - {fileID: 11400000, guid: d131c179610213842b4acaddab5d23aa, type: 2}
+  - {fileID: 11400000, guid: 2f642a3abe9f2ee4eb09137078a8f13d, type: 2}
+  - {fileID: 11400000, guid: 4cdc0fbc52e533f4fbf14fbcac02e434, type: 2}
+  - {fileID: 11400000, guid: 22a5f8e1c7660fe45baccbe4fcc14b49, type: 2}
+  - {fileID: 11400000, guid: e4c518cc8e77a084a9a99d74b90bb651, type: 2}
+  - {fileID: 11400000, guid: 7b23471ddc207494695c0e1f223538ad, type: 2}
+  - {fileID: 11400000, guid: 77d4dc44eca349a4e8f1ba7e26bcaa98, type: 2}
+  characters:
+  - id: mender
+    displayName: The Mender
+    portrait: {fileID: 21300000, guid: 885f86fb75e601848a8f0f345fca79e8, type: 3}
+    bio: That's me! I listen, look for clues and help people understand each other.
+    tagline: 
+    traits: []
+    home: 
+    relationshipKey: 
+    companion: 0
+  - id: wick
+    displayName: Wick
+    portrait: {fileID: 21300000, guid: fec3ec91de93cc0479c57c8a8a748ec9, type: 3}
+    bio: A talking lantern, my guide and companion.
+    tagline: My lantern guide and best friend.
+    traits:
+    - Bright
+    - Wise
+    - Encouraging
+    home: lantern_tree
+    relationshipKey: 
+    companion: 1
+  - id: bramble
+    displayName: Bramble
+    portrait: {fileID: 21300000, guid: 3cd43ea6ba1ad814dbf9cd282abc62eb, type: 3}
+    bio: A gentle hedgehog gardener who looks after the shed and the seeds.
+    tagline: The gentle gardener of Threadwell Green.
+    traits:
+    - Gentle
+    - Hard-working
+    - Shy
+    home: brambles_shed
+    relationshipKey: Bramble
+    companion: 0
+  - id: fen
+    displayName: Fen
+    portrait: {fileID: 21300000, guid: 5550048af59874c4080bcbc37c877f56, type: 3}
+    bio: Keeper of the grove. Cares deeply about Big Sun.
+    tagline: Keeper of the grove, who loves Big Sun.
+    traits:
+    - Caring
+    - Passionate
+    - Honest
+    home: fens_house
+    relationshipKey: Fen
+    companion: 0
+  - id: pip
+    displayName: Pip
+    portrait: {fileID: 21300000, guid: c03ef8051369d5045bf937a80176176c, type: 3}
+    bio: A curious moss sprite who notices the little things.
+    tagline: The moss sprite who notices little things.
+    traits:
+    - Observant
+    - Curious
+    - Truthful
+    home: pips_treehouse
+    relationshipKey: Pip
+    companion: 0
+  - id: rook
+    displayName: Rook
+    portrait: {fileID: 21300000, guid: 65b0c18b983e87f43b2e5ac82960c976, type: 3}
+    bio: A watchful sprite who tends the compost heap.
+    tagline: The watchful keeper of the compost heap.
+    traits:
+    - Watchful
+    - Fair
+    - Calm
+    home: compost_mud
+    relationshipKey: Rook
+    companion: 0
+  - id: gardener
+    displayName: Concerned Gardener
+    portrait: {fileID: 21300000, guid: 20383824540c1d04eb42f9a55e659847, type: 3}
+    bio: Grows the prettiest flowers near the beehive.
+    tagline: Grows the prettiest flowers by the hive.
+    traits:
+    - Proud
+    - Careful
+    - Kind
+    home: beehive
+    relationshipKey: 
+    companion: 0
+  - id: beefriend
+    displayName: Bee Supporter
+    portrait: {fileID: 21300000, guid: 295e6fa8858739e42a64f024ddc4391d, type: 3}
+    bio: Loves the bees and everything they do for the garden.
+    tagline: A friend to every buzzing bee.
+    traits:
+    - Loyal
+    - Cheerful
+    - Protective
+    home: beehive
+    relationshipKey: 
+    companion: 0
+  - id: neighbour
+    displayName: Worried Neighbour
+    portrait: {fileID: 21300000, guid: c4231f71fd39fd24da1a47bcc4aa4164, type: 3}
+    bio: Walks the muddy path every morning.
+    tagline: Walks the muddy path every morning.
+    traits:
+    - Practical
+    - Friendly
+    - Careful
+    home: compost_mud
+    relationshipKey: 
+    companion: 0
+  - id: pathhelper
+    displayName: Path Helper
+    portrait: {fileID: 21300000, guid: e0c62d0fadf8f534caf8505cc74b6240, type: 3}
+    bio: Always first to grab a shovel when something needs fixing.
+    tagline: Always first to grab a shovel.
+    traits:
+    - Helpful
+    - Brave
+    - Hard-working
+    home: compost_mud
+    relationshipKey: 
+    companion: 0
+  snapshots:
+  - {fileID: 21300000, guid: 174793408438cfd46b94288432de5686, type: 3}
+  - {fileID: 21300000, guid: 48ef053d28d989f4287d4c47fed37db2, type: 3}
+  - {fileID: 21300000, guid: e373d51ed7c8b17488264d0788ea3b98, type: 3}
+  - {fileID: 21300000, guid: a03664d96d271c746b1627f66d957ed5, type: 3}
+  - {fileID: 21300000, guid: d249fb8a0c7089b41a09c5bfd3f16965, type: 3}
+  - {fileID: 21300000, guid: b4abfb2c2cebd6940a94e2476f3e0c60, type: 3}
+  - {fileID: 21300000, guid: c0b203f862d846d47a1cdc1e1124121a, type: 3}
+  - {fileID: 21300000, guid: 9a70fdfbb6cd6f741854a624f4efcfb8, type: 3}
+  - {fileID: 21300000, guid: f215022f5720af74aa4b2ef9f685b138, type: 3}
+  - {fileID: 21300000, guid: af17e0f79b7fa19419f54ab8ad5dc15a, type: 3}
+  - {fileID: 21300000, guid: 43a150d807c341340bb633b120723731, type: 3}
+  - {fileID: 21300000, guid: 6270b6d02650f0745928f783fe08ccda, type: 3}
+  - {fileID: 21300000, guid: 8665d98563193e74a96634e24bb38a03, type: 3}
+  - {fileID: 21300000, guid: 7a7fd4a7dfbbfea4da5df056c1a0afb9, type: 3}
+  - {fileID: 21300000, guid: 958192373558e3745a280e44daa9e0ad, type: 3}
+  - {fileID: 21300000, guid: 1551669b35aada04f8c004447d68b3f4, type: 3}
+  - {fileID: 21300000, guid: 650ecb2a677e82a4c8d32b0c090186de, type: 3}
+  - {fileID: 21300000, guid: 3f33db9367c250b42ad007f6a9c45c52, type: 3}
+  - {fileID: 21300000, guid: 5d889fa22bbce3d4684398339e37840f, type: 3}
+  - {fileID: 21300000, guid: d6e9fb1493f34ab47bea3e859e9ecde0, type: 3}
+  - {fileID: 21300000, guid: f9a66c98c0341054190131dfd56aa4e5, type: 3}
+  - {fileID: 21300000, guid: abaf12c7c8152f145b5b3d0f1ecd6ab7, type: 3}
+  - {fileID: 21300000, guid: 8fd145f4bc33e4f4f95200360d79b31d, type: 3}
+  - {fileID: 21300000, guid: 368b5cfdfe4ab63459ed229ba9150093, type: 3}
+  - {fileID: 21300000, guid: ba8e763e5cfe6fb429dbf1eb054c8028, type: 3}
+  - {fileID: 21300000, guid: 2b8a5122614fcb0469ba39b06ef22aac, type: 3}
+  - {fileID: 21300000, guid: 226d118074c87404388c6f53248b41d0, type: 3}
+  seedSampleMemories: 1
+  places:
+  - id: lantern_tree
+    displayName: The Lantern Tree
+    tagline: Where Wick's light first glowed
+    description: A great old tree hung with lanterns at the top of the village. Wick
+      says it's the oldest light in Wickwood.
+    snapshot: Snap_Place_LanternTree
+    mapPosition: {x: 0, y: 48}
+    radius: 12
+    scene: 
+    residents:
+    - wick
+    memoryLocations: []
+  - id: menders_home
+    displayName: "The Mender\u2019s Home"
+    tagline: My cosy little home
+    description: A round, warm cottage with a felt roof. A good place to rest and
+      plan the next adventure.
+    snapshot: Snap_Place_Home
+    mapPosition: {x: -15, y: 33.5}
+    radius: 8
+    scene: Cottage_Interior
+    residents: []
+    memoryLocations: []
+  - id: greenhouse
+    displayName: The Greenhouse
+    tagline: Where seedlings grow strong
+    description: A glass house full of sprouts and seedlings, kept snug and warm
+      all year round.
+    snapshot: Snap_Place_Greenhouse
+    mapPosition: {x: -24, y: 21}
+    radius: 7
+    scene: Greenhouse_Area
+    residents: []
+    memoryLocations: []
+  - id: threadwell_green
+    displayName: Threadwell Green
+    tagline: The heart of the village
+    description: The village green where Big Sun, the garden's brightest flower,
+      grows. Everyone meets here.
+    snapshot: Snap_BigSun
+    mapPosition: {x: 0, y: 0}
+    radius: 12
+    scene: 
+    residents:
+    - bramble
+    - fen
+    - pip
+    memoryLocations:
+    - Threadwell Green
+    - By Big Sun
+    - The Garden Checklist
+  - id: brambles_shed
+    displayName: "Bramble\u2019s Shed"
+    tagline: Seeds, tools and a squeaky latch
+    description: Bramble's tidy garden shed, full of seed packets, watering cans
+      and a latch that needs fixing.
+    snapshot: Snap_Shed
+    mapPosition: {x: -13, y: 9}
+    radius: 7
+    scene: 
+    residents:
+    - bramble
+    memoryLocations:
+    - Bramble's Shed
+    - The Path to the Shed
+  - id: fens_house
+    displayName: "Fen\u2019s House"
+    tagline: Home of the grove keeper
+    description: Fen's leafy house beside the grove. Fen keeps a careful eye on Big
+      Sun from here.
+    snapshot: Snap_FenTalk
+    mapPosition: {x: 13.5, y: 11}
+    radius: 7
+    scene: 
+    residents:
+    - fen
+    memoryLocations:
+    - Fen's House
+  - id: pips_treehouse
+    displayName: "Pip\u2019s Treehouse"
+    tagline: A lookout for noticing little things
+    description: A treehouse with a rope ladder and a view over the meadow. Pip spots
+      everything from up here.
+    snapshot: Snap_KiteFriend
+    mapPosition: {x: 27, y: 3}
+    radius: 7
+    scene: 
+    residents:
+    - pip
+    memoryLocations:
+    - Pip's Treehouse
+    - The Kite Meadow
+  - id: beehive
+    displayName: The Beehive
+    tagline: Buzzing with busy bees
+    description: A cheerful hive beside the flower beds. The bees help every flower
+      in the garden grow.
+    snapshot: Snap_Bees
+    mapPosition: {x: -14, y: -10}
+    radius: 7
+    scene: 
+    residents:
+    - gardener
+    - beefriend
+    memoryLocations:
+    - The Beehive
+  - id: compost_mud
+    displayName: Compost & Mud
+    tagline: Where old leaves become new soil
+    description: Rook's compost heap and the path that turns muddy after rain. Mind
+      your step!
+    snapshot: Snap_Rook
+    mapPosition: {x: 12.5, y: -17}
+    radius: 8
+    scene: 
+    residents:
+    - rook
+    - neighbour
+    - pathhelper
+    memoryLocations:
+    - Compost
+    - Muddy Path
+  - id: village_gate
+    displayName: The Flower Gate
+    tagline: The way into Threadwell
+    description: A flower-covered archway that welcomes everyone into the village.
+    snapshot: Snap_Place_Gate
+    mapPosition: {x: 0, y: -26}
+    radius: 9
+    scene: 
+    residents: []
+    memoryLocations: []
+  - id: whispering_woods
+    displayName: The Whispering Woods
+    tagline: Tall trees and soft whispers
+    description: A deep, quiet forest to the west where the leaves seem to whisper
+      secrets.
+    snapshot: Snap_Place_Woods
+    mapPosition: {x: -55, y: 4}
+    radius: 22
+    scene: Forest_Area
+    residents: []
+    memoryLocations: []
+  - id: hidden_cave
+    displayName: The Hidden Cave
+    tagline: A secret tucked into the hills
+    description: A cave hidden among mossy rocks. Who knows what's waiting inside?
+    snapshot: Snap_Place_Cave
+    mapPosition: {x: -63.5, y: -12.5}
+    radius: 9
+    scene: 
+    residents: []
+    memoryLocations: []
+  - id: fallen_path
+    displayName: The Fallen Path
+    tagline: Where an old tree came down
+    description: A winding path where a great tree once fell. Now flowers grow along
+      its trunk.
+    snapshot: Snap_Place_FallenPath
+    mapPosition: {x: 33, y: -31}
+    radius: 12
+    scene: 
+    residents: []
+    memoryLocations: []
+  - id: sunny_gardens
+    displayName: The Sunny Gardens
+    tagline: Rows of flowers in the sunshine
+    description: Bright gardens to the east, full of flower rows and happy bees.
+    snapshot: Snap_Place_Gardens
+    mapPosition: {x: 46, y: -6}
+    radius: 6
+    scene: Garden_Area
+    residents: []
+    memoryLocations: []

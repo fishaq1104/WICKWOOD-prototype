@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e2c91e5eb7e1ab4eb85033426b82f87, type: 3}
+  m_Name: MEM_S3_BrokenKite
+  m_EditorClassIdentifier: Assembly-CSharp::Wickwood.WWMemoryDef
+  memory:
+    id: MEM_S3_BrokenKite
+    title: The Broken Kite
+    chapter: "Side Story \u2022 The Kite Meadow"
+    location: The Kite Meadow
+    description: "I discovered that the village's special kite was damaged. It had
+      a big tear and its tail was snapped. The residents were worried\u2026"
+    playerChoice: 
+    outcome: Wick reminded me to find out what happened before deciding anything.
+    characters:
+    - characterId: wick
+      role: Helped discover the problem.
+    - characterId: pip
+      role: Was worried about the kite.
+    snapshot: Snap_KiteBroken
+    category: 3
+    order: 0
+    recordedAt: 
+  triggerFlag: 
+  useLastDialogueChoice: 0
+  isSample: 1
